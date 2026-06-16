@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<div class="card">
+
+<h2>Student Registration</h2>
+
+<form action="register" method="post">
+
+<input type="text"
+       name="name"
+       placeholder="Enter Name"
+       pattern="[A-Za-z ]{3,30}"
+       title="Only letters allowed"
+       required>
+
+<input type="text"
+       name="username"
+       placeholder="Enter Username"
+       minlength="4"
+       maxlength="20"
+       required>
+
+<input type="password"
+       name="password"
+       placeholder="Enter Password"
+       pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}"
+       title="Password must contain uppercase, lowercase and number"
+       required>
+
+<input type="tel"
+       name="phone"
+       placeholder="Enter Phone Number"
+       pattern="[0-9]{10}"
+       title="Enter 10 digit phone number"
+       required>
+
+<input type="submit" value="Register">
+
+</form>
+
+</div>
+</div>
+
+</body>
+</html>
